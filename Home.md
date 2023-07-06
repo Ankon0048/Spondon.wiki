@@ -32,6 +32,6 @@ We Work Together to Drive This Project. [This](https://github.com/users/Ankon004
 * [UI MockUps](https://github.com/Ankon0048/Spondon/wiki/UI-Mockup)
 * [Story Board](https://github.com/Ankon0048/Spondon/wiki/Story-Board)
 * [App Video](https://github.com/Ankon0048/Spondon/wiki/Final-App-Video)
-* [UML Diagram](https://github.com/Ankon0048/Spondon/wiki/UML-Diagram)
 * [Testing Video](https://github.com/Ankon0048/Spondon/wiki/Testing-Video)
+* [UML Diagram](https://github.com/Ankon0048/Spondon/wiki/UML-Diagram)
 * [JavaDoc](https://ankon0048.github.io/Javadoc/com/example/spondon/package-summary.html)
