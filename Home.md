@@ -26,7 +26,7 @@ The **Spondon** app includes the following features:
 Our Focus: Delivering a User-Friendly, Engaging, and Intuitive Experience for Effortless Monitoring and Tracking of Blood Pressure and Heart Rate Data.
 
 ## Task Distribution
-We Work Together to Drive This Project. [This](https://github.com/Ankon0048/Spondon/graphs/contributors) is our Work Distribution.
+We Work Together to Drive This Project. [This](https://github.com/users/Ankon0048/projects/1/views/1) is our Work Distribution.
 
 # Important Links
 * [UML Diagram](https://github.com/Ankon0048/Spondon/wiki/UML-Diagram)
