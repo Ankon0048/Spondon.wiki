@@ -29,8 +29,8 @@ Our Focus: Delivering a User-Friendly, Engaging, and Intuitive Experience for Ef
 We Work Together to Drive This Project. [This](https://github.com/users/Ankon0048/projects/1/views/1) is our Work Distribution.
 
 # Important Links
-* [UML Diagram](https://github.com/Ankon0048/Spondon/wiki/UML-Diagram)
 * [UI MockUps](https://github.com/Ankon0048/Spondon/wiki/UI-Mockup)
 * [Story Board](https://github.com/Ankon0048/Spondon/wiki/Story-Board)
 * [App Video](https://github.com/Ankon0048/Spondon/wiki/Final-App-Video)
+* [UML Diagram](https://github.com/Ankon0048/Spondon/wiki/UML-Diagram)
 * [Testing Video](https://github.com/Ankon0048/Spondon/wiki/Testing-Video)
