@@ -13,6 +13,7 @@
 | Github Profile: [Ankon](https://github.com/Ankon0048) | Github Profile: [Kaisarul](https://github.com/kawshik244) |
 ## Spondon Functionality
 The **Spondon** app includes the following features:
+* 
 
 * User Registration and Login with Google Authentication
 * Blood Pressure Data Management and Visualization
