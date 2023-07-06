@@ -13,17 +13,16 @@
 | Github Profile: [Ankon](https://github.com/Ankon0048) | Github Profile: [Kaisarul](https://github.com/kawshik244) |
 ## Spondon Functionality
 The **Spondon** app includes the following features:
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
 
+* User Registration and Login with Google Authentication
+* Blood Pressure Data Management and Visualization
+* Measurement Recording Page: Capture Vital Data including Date, Time, Systolic Pressure, Diastolic Pressure, Heart Rate, and Comments in a Card View
+* Update and Delete Data: Modify and Refresh Existing Measurement Details and can Delete the record From Card view
+* Add New Records with Date and Time
+* Highlight or flag unusual blood pressure
+* Measurement List Display: View a Comprehensive List of Measurements, including Date, Systolic Pressure, Diastolic Pressure, Heart Rate and Comment
 
+Our Focus: Delivering a User-Friendly, Engaging, and Intuitive Experience for Effortless Monitoring and Tracking of Blood Pressure and Heart Rate Data.
 
-
+## Task Distribution
+We Work Together to Drive This Project. [This](https://github.com/Ankon0048/Spondon/graphs/contributors) is our Work Distribution.
